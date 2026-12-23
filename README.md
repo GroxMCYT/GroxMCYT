@@ -4,7 +4,7 @@
 
 <div align="center">
 
-< detaylar >
+< detail > 
 <summary> ────୨ ৎ──── </summary>​​​
 
 ---
@@ -16,12 +16,12 @@ $\textcolor{#6F8B2C}{\text{frox INT,,}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ�
 $\textcolor{#8B2C6C}{\text{cudcomf}}$
 $\textcolor{#6F8B2C}{\text{enc}}$
 $\textcolor{#8B2C6C}{\text{int}}$
-$\textcolor{#6F8B2C}{\text{her zaman}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\textcolor{#6F8B2C}{\text{always !!}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{꒰ ♡ ꒱ ──୨୧── ⋆౨ৎ˚⟡˖}}$
 
 ---
 
-</detaylar>​​
+</detail>​​
 
 </ div >
 
