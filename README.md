@@ -19,6 +19,17 @@ $\textcolor{#8B2C6C}{\text{int}}$
 $\textcolor{#6F8B2C}{\text{always}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{꒰ ♡ ꒱  ──୨୧──  ⋆౨ৎ˚⟡˖}}$
 
+$\textcolor{#6F8B2C}{\text{PT's grox}}$
+
+[casinotown](https://github.com/casinotown) ♡ 
+[paw-town](https://github.com/paw-town) ♡ 
+[pt-fandom](https://github.com/pt-fandom) ♡ 
+[pt-fashion](https://github.com/pt-fashion) ♡ 
+[pt-everypony](https://github.com/pt-everypony) ♡ 
+[pt-heavyfictkin](https://github.om/pt-heavyfictkin) ♡ 
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans) ♡ 
+[ponychievements](https://github.com/ponychievements)
+
 ---
 
 </details>
