@@ -12,7 +12,7 @@
 
 ---
 
- $\textcolor{#6F8B2C}{\text{꒰ ♡ ꒱ ──୨୧──  ⋆౨ৎ˚⟡˖}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{Gatita}}$
 $\textcolor{#6F8B2C}{\text{frox INT,,}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{cudcomf}}$
