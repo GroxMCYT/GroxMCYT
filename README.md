@@ -18,8 +18,7 @@ $\textcolor{#6F8B2C}{\text{frox INT,,}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ�
 $\textcolor{#8B2C6C}{\text{cudcomf}}$
 $\textcolor{#6F8B2C}{\text{enc}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{int}}$
-$\textcolor{#6F8B2C}{\text{always}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ$\textcolor{#8B2C6C}{\text{꒰ ♡ ꒱  ──୨୧──  ⋆౨ৎ˚⟡˖}}$
-
+$\textcolor{#6F8B2C}{\text{always}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#6F8B2C}{\text{PT's grox}}$
 
 [casinotown](https://github.com/casinotown) ♡ 
