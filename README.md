@@ -3,7 +3,7 @@
 [![Hits](https://hits.sh/github.com/GroxMCYT.svg?label=justㅤgrox&extraCount=1000&color=6F8B2C&labelColor=8B2C6C)](https://hits.sh/github.com/GroxMCYT/)
 
 <img src="https://github.com/GroxMCYT/GroxMC/blob/7368ec7014decb7918563dc0a002ba8ee9305f1a/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223204844.png">
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://github.com/GroxMCYT/GroxMCYT/blob/b2e32ed40367d67f396751858dbfa46c66b8aec4/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223405.png" width="60">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <div align="center">
 
