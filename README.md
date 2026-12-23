@@ -32,7 +32,7 @@ $\textcolor{#6F8B2C}{\text{PT's grox}}$
 [pt-hall-of-fans](https://github.com/pt-hall-of-fans) ♡ 
 [ponychievements](https://github.com/ponychievements)
 
-<img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="60">
+<img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70">
 
 ---
 
@@ -40,7 +40,7 @@ $\textcolor{#6F8B2C}{\text{PT's grox}}$
 
 </div>
 
-<img src="https://raw.githubusercontent.com/GroxMCYT/GroxMC/a1bf0618fede915f654b8e297d2cfa632df69b0c/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223205513.png" width="60">
+<img src="https://raw.githubusercontent.com/GroxMCYT/GroxMC/a1bf0618fede915f654b8e297d2cfa632df69b0c/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223205513.png" width="65">
 
 
 
