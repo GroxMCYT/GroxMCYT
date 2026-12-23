@@ -14,9 +14,9 @@
 
  $\textcolor{#6F8B2C}{\text{꒰ ♡ ꒱ ──୨୧──  ⋆౨ৎ˚⟡˖}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{Gatita}}$
-$\textcolor{#6F8B2C}{\text{frox INT,,}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\textcolor{#6F8B2C}{\text{frox INT,,}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#8B2C6C}{\text{cudcomf}}$
-$\textcolor{#6F8B2C}{\text{enc}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\textcolor{#6F8B2C}{\text{enc}}$
 $\textcolor{#8B2C6C}{\text{int}}$
 $\textcolor{#6F8B2C}{\text{always}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#6F8B2C}{\text{PT's grox}}$
