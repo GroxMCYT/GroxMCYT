@@ -28,7 +28,7 @@ $\textcolor{#6F8B2C}{\text{PT's grox}}$
 [pt-everypony](https://github.com/pt-everypony) ♡ 
 [pt-heavyfictkin](https://github.om/pt-heavyfictkin) ♡ 
 [pt-hall-of-fans](https://github.com/pt-hall-of-fans) ♡ 
-[ponychievements](https://github.com/ponychievements)
+[ponychievements](https://github.com/ponychievements) ♡ [pt-of-jollyness](https://github.com/pt-of-jollyness) ♡ [ponytown-rewards](https://github.com/ponytown-rewards)
 
 <img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70">
 
